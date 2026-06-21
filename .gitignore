@@ -218,4 +218,9 @@ __marimo__/
 /Baytology/learning_new_consepts/*.py
 /Baytology/notebooks/*.ipynb
 /Baytology/notebooks/analysis-and-segmentation.ipynb
+/Baytology/notebooks
+/Baytology/write_code_book.py
 .env
+/Baytology/deprecated
+/Baytology/main.py
+/Baytology/app_test.py
