@@ -221,6 +221,6 @@ __marimo__/
 /Baytology/notebooks
 /Baytology/write_code_book.py
 .env
-/Baytology/deprecated
+deprecated
 /Baytology/main.py
 /Baytology/app_test.py
