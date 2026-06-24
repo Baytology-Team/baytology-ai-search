@@ -215,12 +215,17 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-/Baytology/learning_new_consepts/*.py
-/Baytology/notebooks/*.ipynb
-/Baytology/notebooks/analysis-and-segmentation.ipynb
-/Baytology/notebooks
-/Baytology/write_code_book.py
+# Project-specific ignores
 .env
-deprecated
-/Baytology/main.py
-/Baytology/app_test.py
+deprecated/
+main.py
+app_test.py
+write_code_book.py
+DataSet/archive.zip
+DataSet/Egypt_Houses_Price.csv
+DataSet/Egypt_Houses_price.zip
+DataSet/egypt_real_estate_listings.csv
+DataSet/egypt_real_estate_preprocessed_embeeded.csv
+DataSet/egypt_real_estate_preprocessed.csv
+notebooks/
+
